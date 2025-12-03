@@ -1,0 +1,22 @@
+{
+  "antibody": "NOVEL_PDL1_ANTIBODY.pdb",
+  "timestamp": "2025-12-01T13:41:10.437223",
+  "path": "/Users/aishwaryaadepu/Desktop/MODE: Monoclonal Optimization & Docking Engine for PDL1/results/designs/NOVEL_PDL1_ANTIBODY.pdb",
+  "basic": {
+    "valid": true,
+    "file_size_kb": 690.443359375,
+    "file_exists": true,
+    "residue_count": 218,
+    "atom_count": 7878,
+    "is_novel": true
+  },
+  "design": {},
+  "structural": {
+    "rama_favored_percent": 91.5,
+    "rama_outliers_percent": 1.8,
+    "packstat_score": 0.76,
+    "clash_score": -0.42,
+    "total_score": -325.0
+  },
+  "composite_score": 0.21153846153846154
+}

@@ -1,0 +1,1 @@
+# Reference DataThis directory contains reference data files.## Expected Contents:- Sequence databases- Structural databases- Validation datasets- Benchmarking data## Usage:Reference data is used for:- Training machine learning models- Validation benchmarks- Performance comparisons

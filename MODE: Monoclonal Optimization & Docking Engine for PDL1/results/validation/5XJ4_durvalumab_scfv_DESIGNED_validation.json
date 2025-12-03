@@ -1,0 +1,27 @@
+{
+  "antibody": "5XJ4_durvalumab_scfv_DESIGNED.pdb",
+  "timestamp": "2025-12-01T13:41:09.650489",
+  "path": "/Users/aishwaryaadepu/Desktop/MODE: Monoclonal Optimization & Docking Engine for PDL1/results/designs/5XJ4_durvalumab_scfv_DESIGNED.pdb",
+  "basic": {
+    "valid": true,
+    "file_size_kb": 599.3779296875,
+    "file_exists": true,
+    "residue_count": 223,
+    "atom_count": 6851,
+    "is_novel": false
+  },
+  "design": {
+    "original_score": 2726.6739309576274,
+    "final_score": 1464.546643580939,
+    "improvement": 1262.1272873766884,
+    "cdr_positions": 47
+  },
+  "structural": {
+    "rama_favored_percent": 91.5,
+    "rama_outliers_percent": 1.8,
+    "packstat_score": 0.76,
+    "clash_score": -0.42,
+    "total_score": -325.0
+  },
+  "composite_score": 0.2587719298245614
+}

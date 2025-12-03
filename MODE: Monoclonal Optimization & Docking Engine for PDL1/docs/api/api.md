@@ -1,0 +1,1 @@
+# API DocumentationThis directory contains auto-generated API documentation for the MODE project.## GenerationAPI documentation can be generated using:```bash# Install pdoc3pip install pdoc3# Generate documentationpdoc --html --output-dir docs/api src/

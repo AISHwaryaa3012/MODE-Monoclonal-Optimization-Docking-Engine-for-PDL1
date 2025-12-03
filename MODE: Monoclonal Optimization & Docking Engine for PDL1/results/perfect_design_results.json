@@ -1,0 +1,44 @@
+[
+  {
+    "label": "5XXY_atezolizumab_fab_designed",
+    "total_score": 2476.5407394025533,
+    "residues": 518,
+    "chains": {
+      "heavy": "A",
+      "light": "H",
+      "antigen": "L"
+    },
+    "timestamp": "2025-12-03T14:06:02.425668",
+    "original_score": 2530.877735559946,
+    "improvement": 54.336996157392605,
+    "type": "design",
+    "cdr_positions": 47
+  },
+  {
+    "label": "5XJ4_durvalumab_scfv_designed",
+    "total_score": 1390.8972715686266,
+    "residues": 439,
+    "chains": {
+      "heavy": "A",
+      "light": "H",
+      "antigen": "L"
+    },
+    "timestamp": "2025-12-03T14:06:03.399844",
+    "original_score": 1463.8753445659117,
+    "improvement": 72.97807299728515,
+    "type": "design",
+    "cdr_positions": 47
+  },
+  {
+    "label": "novel_pdl1_antibody",
+    "total_score": 2472.855623672209,
+    "residues": 518,
+    "chains": 3,
+    "timestamp": "2025-12-03T14:06:04.660416",
+    "original_score": 2530.877735559946,
+    "improvement": 58.02211188773708,
+    "type": "novel_design",
+    "template": "5XXY_atezolizumab_fab",
+    "cdr_positions": 47
+  }
+]

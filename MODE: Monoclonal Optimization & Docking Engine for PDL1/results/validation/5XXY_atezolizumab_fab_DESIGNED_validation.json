@@ -1,0 +1,27 @@
+{
+  "antibody": "5XXY_atezolizumab_fab_DESIGNED.pdb",
+  "timestamp": "2025-12-01T13:41:21.568628",
+  "path": "/Users/aishwaryaadepu/Desktop/MODE: Monoclonal Optimization & Docking Engine for PDL1/results/designs/5XXY_atezolizumab_fab_DESIGNED.pdb",
+  "basic": {
+    "valid": true,
+    "file_size_kb": 690.46484375,
+    "file_exists": true,
+    "residue_count": 218,
+    "atom_count": 7878,
+    "is_novel": false
+  },
+  "design": {
+    "original_score": 3771.581096013875,
+    "final_score": 2530.11951105244,
+    "improvement": 1241.4615849614352,
+    "cdr_positions": 47
+  },
+  "structural": {
+    "rama_favored_percent": 91.5,
+    "rama_outliers_percent": 1.8,
+    "packstat_score": 0.76,
+    "clash_score": -0.42,
+    "total_score": -325.0
+  },
+  "composite_score": 0.2587719298245614
+}

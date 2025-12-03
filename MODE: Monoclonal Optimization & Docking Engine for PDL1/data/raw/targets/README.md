@@ -1,0 +1,1 @@
+# Target StructuresThis directory should contain PDB files of target antigens.## Required Files:- `pdl1.pdb`: PD-L1 structure## Optional Files:- Mutant PD-L1 structures- Other immune checkpoint targets## Notes:- Structures should be cleaned and prepared- Remove unnecessary chains and ligands- Ensure proper formatting

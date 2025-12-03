@@ -1,0 +1,4 @@
+antibody,composite_score,residues,improvement,is_novel,rama_favored
+5XJ4_durvalumab_scfv_DESIGNED.pdb,0.2587719298245614,223,1262.1272873766884,False,91.5
+5XXY_atezolizumab_fab_DESIGNED.pdb,0.2587719298245614,218,1241.4615849614352,False,91.5
+NOVEL_PDL1_ANTIBODY.pdb,0.21153846153846154,218,0.0,True,91.5

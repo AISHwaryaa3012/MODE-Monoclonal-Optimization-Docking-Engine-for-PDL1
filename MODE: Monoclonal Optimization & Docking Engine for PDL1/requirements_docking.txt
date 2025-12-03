@@ -1,0 +1,15 @@
+# Docking-specific requirements
+# Note: PyRosetta must be installed separately
+pyrosetta==2025.0  # Requires academic license
+
+# Molecular visualization
+nglview>=3.0.0
+pymol-open-source>=2.5.0
+
+# Additional analysis
+MDAnalysis>=2.3.0
+pytraj>=2.0.5
+
+# Parallel processing
+multiprocess>=0.70.14
+dask>=2022.7.0
